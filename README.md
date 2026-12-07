@@ -118,7 +118,7 @@ Release versions above were checked on GitHub on 2026-12-07.
 
 ## Early & in-progress
 
-New or experimental repos with no public description yet: [512BootSec](https://github.com/SeanShaffer88/512BootSec), [aitools](https://github.com/SeanShaffer88/aitools), [Beetlebound](https://github.com/SeanShaffer88/Beetlebound), [Blank1](https://github.com/SeanShaffer88/Blank1), [BoardSecrets](https://github.com/SeanShaffer88/BoardSecrets), [DarkSunRise](https://github.com/SeanShaffer88/DarkSunRise), [Grotto](https://github.com/SeanShaffer88/Grotto), [JS13kGame](https://github.com/SeanShaffer88/JS13kGame), [MileZero](https://github.com/SeanShaffer88/MileZero), [Paradox](https://github.com/SeanShaffer88/Paradox), [SlimCore](https://github.com/SeanShaffer88/SlimCore), [Splatterline](https://github.com/SeanShaffer88/Splatterline), [VelveTires](https://github.com/SeanShaffer88/VelveTires).
+New or experimental repos with no public description yet: [aitools](https://github.com/SeanShaffer88/aitools), [Beetlebound](https://github.com/SeanShaffer88/Beetlebound), [Blank1](https://github.com/SeanShaffer88/Blank1), [BoardSecrets](https://github.com/SeanShaffer88/BoardSecrets), [Grotto](https://github.com/SeanShaffer88/Grotto), [JS13kGame](https://github.com/SeanShaffer88/JS13kGame), [Paradox](https://github.com/SeanShaffer88/Paradox), [SlimCore](https://github.com/SeanShaffer88/SlimCore), [Splatterline](https://github.com/SeanShaffer88/Splatterline), [VelveTires](https://github.com/SeanShaffer88/VelveTires).
 
 ## Forks & revivals
 
