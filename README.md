@@ -96,10 +96,7 @@ Release versions above were checked on GitHub on 2026-12-07.
 
 ## Games
 
-- **[BackyardTestLab](https://github.com/SeanShaffer88/BackyardTestLab)** — Windows RC driving sandbox built with Godot
-- **[CinderLauncher](https://github.com/SeanShaffer88/CinderLauncher)** — Personal offline-first Android launcher and local utility tools; alpha development.
 - **[Dustwing](https://github.com/SeanShaffer88/Dustwing)** — Dustwing: an Android 3D moth exploration and rescue prototype
-- **[ShapeTheCurrents](https://github.com/SeanShaffer88/ShapeTheCurrents)** — An original Android game about guiding luminous creatures with temporary currents
 - **[SimAntics](https://github.com/SeanShaffer88/SimAntics)** — A passive, observational ant-farm simulation for Android
 - **[Snake3310](https://github.com/SeanShaffer88/Snake3310)** — Retro Nokia 3310 Snake you can play in your browser. One HTML file with an LCD-style screen, Web Audio sound effects, levels with obstacles and a saved high score.
 
