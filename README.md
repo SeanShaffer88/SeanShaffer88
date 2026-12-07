@@ -1,6 +1,6 @@
 # Sean Shaffer
 
-I build free Windows desktop tools, developer utilities, and World of Warcraft addons. Everything is local-first: no ads, no telemetry, no selling data.
+I build free Windows desktop tools, developer utilities, and World of Warcraft addons. Everything is local-first: no ads, no telemetry, no selling data. Every repository on this account is public.
 
 ## Featured projects
 
@@ -61,11 +61,13 @@ Release versions above were checked on GitHub on 2026-12-07.
 - **[DevTools](https://github.com/SeanShaffer88/DevTools)** — Local Windows developer toolkit
 - **[FieldVerify](https://github.com/SeanShaffer88/FieldVerify)** — On-machine verification checklist runner that bundles evidence (results, report, logs) in one pass
 - **[GateRunner](https://github.com/SeanShaffer88/GateRunner)** — Unified local quality-gate runner with progress, ETA, and warnings for known-dangerous gate patterns
+- **[Paradox](https://github.com/SeanShaffer88/Paradox)** — Zero-dependency Rust prototype for recording and comparing a native program's standard I/O, plus an explicit event-replay library for instrumented applications. Windows 11 x64.
 - **[PublishPilot](https://github.com/SeanShaffer88/PublishPilot)** — Preflight checks, manifest, and blob verification for safe GitHub publishing
 - **[TextSwell](https://github.com/SeanShaffer88/TextSwell)** — Zero-dependency Windows CLI that generates massive test files (multi-GB to TB) in six engineered profiles to stress-test large-file text and hex editors.
 - **[TickGauge](https://github.com/SeanShaffer88/TickGauge)** — Measures frame times, memory footprints, and execution speed across different builds to flag performance regressions early.
 - **[agent-action-recorder](https://github.com/SeanShaffer88/agent-action-recorder)** — Logs GUI interactions, file edits, and CLI commands executed by autonomous assistants, creating a replayable audit trail for debugging agent workflows.
 - **[ai-refactoring-validator](https://github.com/SeanShaffer88/ai-refactoring-validator)** — Automatically cross-checks AI-generated code edits against your project's existing unit test suite before accepting changes.
+- **[aitools](https://github.com/SeanShaffer88/aitools)** — Toolbox of actual files for AI agents and developers: scripts, templates, vendored libraries and assets for Windows software, Android and Godot game dev, Unreal, Unity, Kotlin/C++, Python, HTML/userstyles and PortableApps.
 - **[error-log-synth](https://github.com/SeanShaffer88/error-log-synth)** — Collects raw crash dumps and stack traces, condensing them into structured, plain-English debugging guides ready for coding assistants to act on.
 - **[Feelprint](https://github.com/SeanShaffer88/Feelprint)** — Local game-feel video comparison: align events, calibrate scale, trace motion frame by frame, and export deterministic JSON reports.
 - **[llm-mem-profiler](https://github.com/SeanShaffer88/llm-mem-profiler)** — Monitors real-time VRAM usage during complex reasoning or context-heavy tasks to prevent out-of-memory crashes.
@@ -86,6 +88,7 @@ Release versions above were checked on GitHub on 2026-12-07.
 
 ## World of Warcraft: Forever addons
 
+- **[BoardSecrets](https://github.com/SeanShaffer88/BoardSecrets)** — World of Warcraft: Forever bulletin-board addon (Interface 16001) that shows the unobtained collectibles and points of interest for the zone you are in, with hover map previews and one-click waypoints.
 - **[BuffRadar](https://github.com/SeanShaffer88/BuffRadar)** — Click-to-buff for WoW: Forever, with class and role assignments, caster coordination, raid coverage and readiness, spell-rank limits, town and city pauses, customizable themes, controller support, profiles, and searchable settings.
 - **[DamageTips](https://github.com/SeanShaffer88/DamageTips)** — DamageTips spell tooltip addon for World of Warcraft Forever
 - **[DruidActionBarPager](https://github.com/SeanShaffer88/DruidActionBarPager)** — Automatic action bar paging for druid forms in WoW Forever — Bear, Cat and Moonkin pages switch in combat, with Blizzard, EllesmereUI, Bartender4, ElvUI and Dominos bars
@@ -97,18 +100,18 @@ Release versions above were checked on GitHub on 2026-12-07.
 ## Games
 
 - **[Dustwing](https://github.com/SeanShaffer88/Dustwing)** — Dustwing: an Android 3D moth exploration and rescue prototype
+- **[Grotto](https://github.com/SeanShaffer88/Grotto)** — An ambient pixel-art sanctuary for Android: a glowing mushroom grotto to watch while winding down. No points, timers or goals. Includes a live wallpaper and a synthesized soundscape.
+- **[JS13kGame](https://github.com/SeanShaffer88/JS13kGame)** — VOID RUNNER: a complete HTML5 shooter in a 5.9 KB zip — 5 levels, 4 enemy types, a 3-phase boss, procedural graphics and synthesized audio, all in one HTML file.
 - **[SimAntics](https://github.com/SeanShaffer88/SimAntics)** — A passive, observational ant-farm simulation for Android
 - **[Snake3310](https://github.com/SeanShaffer88/Snake3310)** — Retro Nokia 3310 Snake you can play in your browser. One HTML file with an LCD-style screen, Web Audio sound effects, levels with obstacles and a saved high score.
+- **[Splatterline](https://github.com/SeanShaffer88/Splatterline)** — A tactical paintball auto-battler for Windows, built with Godot 4.7: plan the break, the playbook and the gear, then watch your squad play it out.
+- **[VelveTires](https://github.com/SeanShaffer88/VelveTires)** — An endless midnight motorcycle daydream: ride through lantern streets beneath a crimson sky and a blue moon. No timer, crashes, score, traffic or finish line.
 
 ## Knowledge bases & userscripts
 
 - **[dev-resource-explorer](https://github.com/SeanShaffer88/dev-resource-explorer)** — A searchable, accessible field guide to development tools, libraries, SDKs, and APIs. Powered by the useful-dev-resources catalog.
 - **[feedly-clean-sidebar](https://github.com/SeanShaffer88/feedly-clean-sidebar)** — Userscript for Feedly: hides the Create AI Feed, Search, Go to…, Read later and Recently read sidebar items, and continuously hides Upgrade buttons, links and banners as they appear.
 - **[muse-allow-alerter](https://github.com/SeanShaffer88/muse-allow-alerter)** — Firefox userscript that alerts you when a Muse approval card appears — flashing tab title, soft ping, and a highlighted Allow button. Alert-only: it never clicks; the decision stays yours.
-
-## Early & in-progress
-
-New or experimental repos with no public description yet: [aitools](https://github.com/SeanShaffer88/aitools), [BoardSecrets](https://github.com/SeanShaffer88/BoardSecrets), [Grotto](https://github.com/SeanShaffer88/Grotto), [JS13kGame](https://github.com/SeanShaffer88/JS13kGame), [Paradox](https://github.com/SeanShaffer88/Paradox), [Splatterline](https://github.com/SeanShaffer88/Splatterline), [VelveTires](https://github.com/SeanShaffer88/VelveTires).
 
 ## Forks & revivals
 
