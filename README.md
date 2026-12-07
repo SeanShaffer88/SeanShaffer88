@@ -117,27 +117,13 @@ Release versions above were checked on GitHub on 2026-12-07.
 Forks I keep for reference, fixes, or revival work. Upstream projects keep their own credit and licenses.
 
 - **[ai.md](https://github.com/SeanShaffer88/ai.md)** — Local-first notes app with a built-in catalog of MCP servers, skills, and AI prompt templates with {{variables}} and a Run prompt sheet. Fork of quiet-md.
-- **[ApkStart](https://github.com/SeanShaffer88/ApkStart)** — Windows 上的安卓应用运行器：双击 APK 即装，应用以独立窗口与桌面图标运行，自持 QEMU 运行时
-- **[CanMan](https://github.com/SeanShaffer88/CanMan)** — Minimal Windows system-tray snippet manager written in pure Rust from scratch (stdlib + Win32 only). Nested tray menus, clipboard copy, folder tree editor, hotkey toggle, themes, autostart. Local-first.
-- **[CleanYourTV](https://github.com/SeanShaffer88/CleanYourTV)** — Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.
-- **[CLI-Anything](https://github.com/SeanShaffer88/CLI-Anything)** — "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything.cc/
-- **[ECC](https://github.com/SeanShaffer88/ECC)** — The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
-- **[Ferrite](https://github.com/SeanShaffer88/Ferrite)** — A fast, lightweight text editor for Markdown, JSON, YAML, and TOML files. Built with Rust and egui for a native, responsive experience.
 - **[HashPad](https://github.com/SeanShaffer88/HashPad)** — HashPad 0.1.0-beta.1: offline-first encrypted URL workspaces and a portable Windows x64 tray app. Notes, diffs, calculations, boards, grids, diagrams, QR sharing, coding handoff and browser clipping. No account or backend.
-- **[ironPad](https://github.com/SeanShaffer88/ironPad)** — Ironpad is a local-first, file-based project management system I've been building with AI. Rust backend (Axum), Vue 3 frontend, markdown files as the database, Git integration for versioning
-- **[MajorPrivacy](https://github.com/SeanShaffer88/MajorPrivacy)** — Advanced Privacy Tool for Windows
-- **[Prism-Downloader](https://github.com/SeanShaffer88/Prism-Downloader)** — Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.
-- **[Prompt-Hub](https://github.com/SeanShaffer88/Prompt-Hub)** — This repository features a rich collection of optimized prompts for AI applications, focusing on ChatGPT and other conversational agents. Each prompt is organized by roles or specific use cases, helping streamline tasks across industries and boost productivity.
-- **[rea](https://github.com/SeanShaffer88/rea)** — Reference/contribution fork of morluto/rea; upstream documentation and releases remain upstream-owned.
 - **[RepairKit](https://github.com/SeanShaffer88/RepairKit)** — Windows repair contribution fork of Foulest/RepairKit; hardening and release-pipeline work is proposed in PR #1.
 - **[Sapwood](https://github.com/SeanShaffer88/Sapwood)** — Sapwood is a read-only disk-usage explorer for Windows. One PowerShell 7 script opens a WPF window, scans a local folder or UNC path, and shows logical size while the scan runs. Find large, stale, and name-matched folders, then open them in Explorer. It does not delete files or send telemetry.
-- **[skills](https://github.com/SeanShaffer88/skills)** — Reference/contribution fork of vercel-labs/skills. Upstream owns the skills CLI and its distribution.
 - **[Tiny11Builder](https://github.com/SeanShaffer88/Tiny11Builder)** — Tiny11Builder development fork of ntdevlabs/tiny11builder. WinUI source; upstream distribution permission remains unresolved (NOTICE.md).
 - **[TrayVault](https://github.com/SeanShaffer88/TrayVault)** — A native Windows clipboard history manager, one Rust binary, zero third-party crates. Search, pin, and paste text, rich text, and images from the tray or a global hotkey. Everything stays local. No accounts, no cloud, no telemetry.
 - **[UniGetUI](https://github.com/SeanShaffer88/UniGetUI)** — UniGetUI: The Graphical Interface for your package managers. Could be terribly described as a package manager manager to manage your package managers
 - **[win-pipe-revival](https://github.com/SeanShaffer88/win-pipe-revival)** — Independent goodtrailer/win-pipe revival: C++17 Windows named pipes, bounded I/O and regression tests. v0.2.0: desktop x86/x64.
-- **[WinScript](https://github.com/SeanShaffer88/WinScript)** — Reference/contribution fork of flick9000/winscript; upstream Windows scripting tool and distribution.
-- **[winutil](https://github.com/SeanShaffer88/winutil)** — Chris Titus Tech's Windows Utility - Install Programs, Tweaks, Fixes, and Updates
 
 ## How I work
 
