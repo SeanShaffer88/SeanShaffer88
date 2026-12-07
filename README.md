@@ -51,7 +51,6 @@ Release versions above were checked on GitHub on 2026-12-07.
 - **[VideoToFrames](https://github.com/SeanShaffer88/VideoToFrames)** — Extract every frame from a video as PNG or JPG on Windows, with a file picker and a JSON command-line mode.
 - **[WinUtil-Redesigns](https://github.com/SeanShaffer88/WinUtil-Redesigns)** — Alternate designs for Chris Titus Tech's WinUtil — each design has its own PowerShell launch command. Same WinUtil underneath, new look on top, via WinUtil's own theme system.
 - **[ytTrayDL](https://github.com/SeanShaffer88/ytTrayDL)** — Windows app for downloading video and audio with yt-dlp. Paste links or watch the clipboard, then manage local playback, tags, lyrics, and conversion.
-- **[ZenPortable](https://github.com/SeanShaffer88/ZenPortable)** — Native Windows portable launcher and profile manager for Zen Browser
 - **[proton-qbit-port-sync](https://github.com/SeanShaffer88/proton-qbit-port-sync)** — Automatically sync qBittorrent’s listening port with Proton VPN port forwarding on Windows. Lightweight PowerShell watcher with a simple installer, encrypted credentials, and automatic startup.
 - **[MissingPiece](https://github.com/SeanShaffer88/MissingPiece)** — Offline Windows evidence notebook with sourced timelines, uncertainty tracking, exact duplicate detection, and explainable next-clue ranking. Native Python/Tk app and JSON CLI.
 
@@ -97,18 +96,13 @@ Release versions above were checked on GitHub on 2026-12-07.
 
 ## Games
 
-- **[ApexStrider](https://github.com/SeanShaffer88/ApexStrider)** — Offline Android mech action game built with Godot 4.7.2
 - **[BackyardTestLab](https://github.com/SeanShaffer88/BackyardTestLab)** — Windows RC driving sandbox built with Godot
 - **[CinderLauncher](https://github.com/SeanShaffer88/CinderLauncher)** — Personal offline-first Android launcher and local utility tools; alpha development.
 - **[Dustwing](https://github.com/SeanShaffer88/Dustwing)** — Dustwing: an Android 3D moth exploration and rescue prototype
 - **[EctoCoil](https://github.com/SeanShaffer88/EctoCoil)** — Offline Android spectral serpent hunter built with Godot 4.7.2
-- **[IronHush](https://github.com/SeanShaffer88/IronHush)** — Offline Android tactical mech hunting game — first playable prototype
-- **[LastDeparture](https://github.com/SeanShaffer88/LastDeparture)** — Last Departure: offline third-person T. rex horror game for Android. First playable prototype.
-- **[LuxAndAsh](https://github.com/SeanShaffer88/LuxAndAsh)** — Lux & Ash: third-person mobile zombie survival extraction game (Godot 4.7, Android)
 - **[ShapeTheCurrents](https://github.com/SeanShaffer88/ShapeTheCurrents)** — An original Android game about guiding luminous creatures with temporary currents
 - **[SimAntics](https://github.com/SeanShaffer88/SimAntics)** — A passive, observational ant-farm simulation for Android
 - **[Snake3310](https://github.com/SeanShaffer88/Snake3310)** — Retro Nokia 3310 Snake you can play in your browser. One HTML file with an LCD-style screen, Web Audio sound effects, levels with obstacles and a saved high score.
-- **[Tidewright](https://github.com/SeanShaffer88/Tidewright)** — Original offline coastal action RPG for Android. First playable prototype.
 
 ## Knowledge bases & userscripts
 
@@ -118,7 +112,7 @@ Release versions above were checked on GitHub on 2026-12-07.
 
 ## Early & in-progress
 
-New or experimental repos with no public description yet: [aitools](https://github.com/SeanShaffer88/aitools), [Beetlebound](https://github.com/SeanShaffer88/Beetlebound), [Blank1](https://github.com/SeanShaffer88/Blank1), [BoardSecrets](https://github.com/SeanShaffer88/BoardSecrets), [Grotto](https://github.com/SeanShaffer88/Grotto), [JS13kGame](https://github.com/SeanShaffer88/JS13kGame), [Paradox](https://github.com/SeanShaffer88/Paradox), [SlimCore](https://github.com/SeanShaffer88/SlimCore), [Splatterline](https://github.com/SeanShaffer88/Splatterline), [VelveTires](https://github.com/SeanShaffer88/VelveTires).
+New or experimental repos with no public description yet: [aitools](https://github.com/SeanShaffer88/aitools), [BoardSecrets](https://github.com/SeanShaffer88/BoardSecrets), [Grotto](https://github.com/SeanShaffer88/Grotto), [JS13kGame](https://github.com/SeanShaffer88/JS13kGame), [Paradox](https://github.com/SeanShaffer88/Paradox), [Splatterline](https://github.com/SeanShaffer88/Splatterline), [VelveTires](https://github.com/SeanShaffer88/VelveTires).
 
 ## Forks & revivals
 
