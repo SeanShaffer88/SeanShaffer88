@@ -28,7 +28,6 @@ Release versions above were checked on GitHub on 2026-12-07.
 - **[CtxDrop](https://github.com/SeanShaffer88/CtxDrop)** — Drop files on it and get a menu of quick actions for exactly what you dropped (Windows).
 - **[CursorTrailForWindows](https://github.com/SeanShaffer88/CursorTrailForWindows)** — Lightweight, portable Windows cursor-trail overlay with customizable visual effects.
 - **[DevTextTools](https://github.com/SeanShaffer88/DevTextTools)** — Every text & dev tool, offline — 238 tools for text, encoding, hashing, JSON and developer work, converters, calculators and PDF tools in one free Windows program. No uploads, no account, fully offline.
-- **[ExorSystem](https://github.com/SeanShaffer88/ExorSystem)** — Program Uninstaller
 - **[HeapTrail](https://github.com/SeanShaffer88/HeapTrail)** — Free, local Windows workbench for .NET heap snapshot comparison and memory retention investigation.
 - **[IsoFoundry](https://github.com/SeanShaffer88/IsoFoundry)** — Open-source Windows toolkit for disc burning, ISO/XISO and FAT/VHD image workflows, and bootable USB creation.
 - **[LensText](https://github.com/SeanShaffer88/LensText)** — Offline OCR from a screenshot drag-box, using the Whisper-DLL pattern (one clean DLL, C ABI). Pairs directly with Snipit, no cloud OCR.
